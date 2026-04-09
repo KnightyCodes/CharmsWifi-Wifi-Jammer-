@@ -1,1 +1,3 @@
-# CharmsWifi-Wifi-Jammer-
+- Thanks for using CharmsWifi, the best wifi jammer software !! :D
+- CharmsWifi can also disconnect any Ip from their wifi !!
+- This is a just a troll project I made cus I was bored :D
